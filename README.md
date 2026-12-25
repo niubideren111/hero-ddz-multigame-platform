@@ -1,6 +1,6 @@
 # hero-ddz-multigame-platform,全栈多人在线棋牌大厅平台，斗地主源码，扎金花源码，牛牛源码，红黑大战，龙虎斗，捕鱼源码，百人牛牛，龙虎斗
 
-
+[简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 # 英雄斗地主多游戏平台
 
 **一套完整、可运行的多人在线休闲游戏平台：Cocos2d-x Lua 客户端 + Erlang/OTP 服务端 + PHP 运营后台 + MySQL。**
