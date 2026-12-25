@@ -46,12 +46,12 @@
 !(docs/assets/Screenshots/55555.png)
 
 
-!(docs/assets/Screenshots/66666.png)
-!(docs/assets/Screenshots/77777.png)
+![拼十](docs/assets/Screenshots/66666.png)
+![拼十游戏中]((docs/assets/Screenshots/77777.png)
 
-!(docs/assets/Screenshots/88888.png)
-!(docs/assets/Screenshots/901.png)
-!(docs/assets/Screenshots/9999.png)
+![龙虎斗](docs/assets/Screenshots/88888.png)
+![百人牛牛](docs/assets/Screenshots/901.png)
+![百人牛牛](docs/assets/Screenshots/9999.png)
 ## 架构
 
 ```text
