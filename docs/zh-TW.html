@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>英雄鬥地主源碼｜鬥地主·紮金花·棋牌大廳｜Cocos2d-x Lua + Erlang</title>
+<meta name="description" content="英雄鬥地主多人線上棋牌大廳源碼：鬥地主、紮金花（拼三張）、拼十、百人牛牛、千炮捕魚、龍虎鬥、紅黑大戰。Cocos2d-x Lua 用戶端 + Erlang/OTP 多節點伺服器 + PHP 運營後台 + MySQL，含大廳、房間、匹配、機器人、模擬儲值、活動、公告、排行榜和部署文件。">
+<meta name="keywords" content="鬥地主源碼,紮金花源碼,拼三張源碼,棋牌大廳源碼,棋牌遊戲源碼,牛牛源碼,紅黑大戰源碼,龍虎鬥源碼,捕魚源碼,多人在線棋牌,Cocos2d-x,Lua,Erlang遊戲伺服器,遊戲伺服器源碼,匹配系統,機器人玩家,運營後台">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://github.com/niubideren111/hero-ddz-multigame-platform/zh-TW.html">
+<link rel="alternate" hreflang="zh-CN" href="https://github.com/niubideren111/hero-ddz-multigame-platform/">
+<link rel="alternate" hreflang="zh-TW" href="https://github.com/niubideren111/hero-ddz-multigame-platform/zh-TW.html">
+<link rel="alternate" hreflang="en" href="https://github.com/niubideren111/hero-ddz-multigame-platform/en.html">
+<link rel="alternate" hreflang="x-default" href="https://github.com/niubideren111/hero-ddz-multigame-platform/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="英雄鬥地主源碼｜鬥地主·紮金花·棋牌大廳">
+<meta property="og:description" content="7款遊戲共用大廳、帳號和運營後台；Cocos2d-x Lua + Erlang/OTP + PHP + MySQL；含部署文件、演示 APK 和商業授權說明。">
+<meta property="og:url" content="https://github.com/niubideren111/hero-ddz-multigame-platform/zh-TW.html">
+<meta property="og:image" content="https://github.com/niubideren111/hero-ddz-multigame-platform/assets/Screenshots/1111.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/Screenshots/1111.png">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"英雄鬥地主多人線上棋牌大廳","applicationCategory":"GameApplication","operatingSystem":"Android","inLanguage":"zh-Hant","description":"鬥地主、紮金花、拼十、百人牛牛、千炮捕魚、龍虎鬥、紅黑大戰共用大廳和運營後台；Cocos2d-x Lua 用戶端、Erlang/OTP 多節點伺服器、PHP/Kohana 後台、MySQL。","url":"https://github.com/niubideren111/hero-ddz-multigame-platform/zh-TW.html","sameAs":["https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby"]}
+</script>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand">英雄鬥地主 · Hero DDZ</div>
+  <nav><a class="navlink" href="#games">遊戲</a><a class="navlink" href="#tech">技術</a><a class="navlink" href="#features">功能</a><a class="navlink" href="#faq">FAQ</a><a class="navlink" href="https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby">GitHub</a></nav>
+  <div class="lang"><a href="./">简体</a><a class="on" href="zh-TW.html">繁體</a><a href="en.html">EN</a></div>
+</div></header>
+<main>
+<div class="wrap hero">
+  <h1>英雄鬥地主<br><span>鬥地主 · 紮金花 · 棋牌大廳源碼</span></h1>
+  <p class="lead">一套可運行的多人線上棋牌大廳：Cocos2d-x Lua 用戶端、Erlang/OTP 多節點伺服器、PHP 運營後台、MySQL 資料庫。七款遊戲共用帳號、大廳、儲值和後台，不是只有幾張截圖。</p>
+  <div class="cta">
+    <a class="btn primary" href="https://github.com/niubideren111/hero-ddz-multigame-platform">查看 GitHub 專案</a>
+    <a class="btn" href="#features">看功能清單</a>
+    <a class="btn" href="#license">源碼與授權</a>
+  </div>
+  <div class="stats"><div class="stat"><b>7</b><span>款遊戲共用大廳</span></div><div class="stat"><b>4</b><span>個 Erlang 服務節點</span></div><div class="stat"><b>1</b><span>套帳號與運營後台</span></div><div class="stat"><b>3</b><span>語言展示頁</span></div></div>
+</div>
+<section id="games"><div class="wrap">
+  <h2>七款遊戲，一套大廳</h2>
+  <p class="note">鬥地主、紮金花（拼三張）、拼十、百人牛牛、千炮捕魚、龍虎鬥、紅黑大戰。玩法共用登入、房間、匹配、機器人、結算、模擬儲值、活動、公告和排行榜。</p>
+  <div class="games"><div class="game">鬥地主</div><div class="game">紮金花（拼三張）</div><div class="game">拼十</div><div class="game">百人牛牛</div><div class="game">千炮捕魚</div><div class="game">龍虎鬥</div><div class="game">紅黑大戰</div><div class="game">活動與轉盤</div></div>
+</div></section>
+<section id="tech"><div class="wrap">
+  <h2>技術底座</h2>
+  <div class="grid">
+    <div class="card"><h3>Cocos2d-x 3.12 + Lua</h3><p>Android 用戶端，場景、房間、牌局和資源熱更新結構完整；Ant 建置 APK。</p></div>
+    <div class="card"><h3>Erlang/OTP 18.3</h3><p>center_server、game_gateway、game_server、game_ai 四節點；玩家行程、房間和機器人分工。</p></div>
+    <div class="card"><h3>PHP + Kohana + MySQL</h3><p>獨立運營後台：伺服器/資料庫設定、即時在線、玩家、儲值、活動、公告和選單權限。</p></div>
+  </div>
+  <div class="arch">Android / Cocos2d-x Lua
+        |
+        | 自訂 TCP 二進位協定
+        v
+   game_gateway
+        |
+        v
+ center_server  &lt;---&gt;  game_server  &lt;---&gt;  game_ai
+        |                |
+        +-------+--------+
+                |
+              MySQL
+                |
+        PHP / Kohana 後台
+                |
+              Apache</div>
+</div></section>
+<section id="features"><div class="wrap">
+  <h2>功能覆蓋</h2>
+  <div class="grid">
+    <div class="card"><h3>玩家側</h3><p>帳號/遊客登入、選房、匹配、機器人補位、完整牌局、結算、續局、離開、模擬儲值、個人資料和玩家資訊。</p></div>
+    <div class="card"><h3>大廳與活動</h3><p>七日福利、活動、公告、排行榜、大轉盤、砸金豬、郵件、兌換和免費金幣入口。</p></div>
+    <div class="card"><h3>運營後台</h3><p>伺服器/大區/資料庫設定、即時資料、玩家查詢、儲值、活動、公告、選單和權限群組。</p></div>
+    <div class="card"><h3>工程能力</h3><p>協定欄位相容、空值保護、玩家行程隔離、斷線重連、房間狀態同步和部署文件。</p></div>
+    <div class="card"><h3>可交付性</h3><p>用戶端、伺服器、運營後台、資料庫腳本、部署說明、演示 APK 和測試帳號。</p></div>
+    <div class="card"><h3>可擴展性</h3><p>多遊戲大廳結構，適合二次開發、品牌替換、訂製玩法和運營活動擴展。</p></div>
+  </div>
+</div></section>
+<section id="screens"><div class="wrap">
+  <h2>介面預覽</h2>
+  <div class="shots"><img src="assets/Screenshots/1111.png" alt="英雄鬥地主大廳介面" loading="lazy"><img src="assets/Screenshots/2323.png" alt="鬥地主牌局介面" loading="lazy"><img src="assets/Screenshots/3333.png" alt="棋牌小遊戲大廳介面" loading="lazy"><img src="assets/Screenshots/444444.png" alt="遊戲結算與活動介面" loading="lazy"></div>
+</div></section>
+<section id="license"><div class="wrap">
+  <h2>演示、源碼與商業授權</h2>
+  <p>公開倉庫是專案展示頁；完整用戶端、伺服器、後台、資料庫和部署文件按商業授權方式交付，支援品牌替換、介面調整、玩法訂製和部署協助。</p>
+  <p class="note">演示使用模擬儲值，不涉及真實貨幣；不提供賭博、私服、外掛、破解或平台審核規避。實際商用需自行取得相應資質並遵守當地法律和平台規則。</p>
+  <div class="cta"><a class="btn primary" href="https://github.com/niubideren111/hero-ddz-multigame-platform/releases">查看 Releases / 演示 APK</a><a class="btn" href="https://t.me/fox_lovemyself">Telegram</a><a class="btn" href="mailto:zyue02561@gmail.com">Email</a></div>
+</div></section>
+<section id="faq"><div class="wrap">
+  <h2>常見問題</h2>
+  <details open><summary>這是完整源碼還是只有展示？</summary><p>公開倉庫用於展示專案；完整用戶端、伺服器、運營後台、資料庫和部署文件按商業授權交付。演示 APK 可以先看實際運行效果。</p></details>
+  <details><summary>包含哪些遊戲？</summary><p>鬥地主、紮金花（拼三張）、拼十、百人牛牛、千炮捕魚、龍虎鬥、紅黑大戰，共用大廳、帳號和運營後台。</p></details>
+  <details><summary>技術棧是什麼？</summary><p>Cocos2d-x 3.12 + Lua 用戶端，Erlang/OTP 18.3 多節點伺服器，PHP/Kohana 運營後台，MySQL 資料庫。</p></details>
+  <details><summary>能保證上架或盈利嗎？</summary><p>不承諾平台審核、收入或運營結果。專案提供可運行的開發/演示版本和技術文件，實際運營取決於產品、合規、推廣和運營能力。</p></details>
+  <details><summary>怎麼聯繫商業合作？</summary><p>透過 GitHub Issues、Telegram @alibabama401 或信箱 ttpoker40@gmail.com 聯繫，說明用途、部署環境和訂製需求。</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="links"><a href="https://github.com/niubideren111/hero-ddz-multigame-platform">GitHub</a><a href="https://github.com/niubideren111/hero-ddz-multigame-platform/releases">Releases</a><a href="./">简体中文</a><a href="en.html">English</a></div><p>英雄鬥地主 · 鬥地主/紮金花/棋牌大廳源碼平台 · 演示環境使用模擬儲值，不涉及真實貨幣。</p></div></footer>
+</body></html>

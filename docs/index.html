@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>英雄斗地主源码｜斗地主·扎金花·棋牌大厅｜Cocos2d-x Lua + Erlang</title>
+<meta name="description" content="英雄斗地主多人在线棋牌大厅源码：斗地主、扎金花（拼三张）、拼十、百人牛牛、千炮捕鱼、龙虎斗、红黑大战。Cocos2d-x Lua 客户端 + Erlang/OTP 多节点服务端 + PHP 运营后台 + MySQL，含大厅、房间、匹配、机器人、模拟充值、活动、公告、排行榜和部署文档。">
+<meta name="keywords" content="斗地主源码,扎金花源码,拼三张源码,棋牌大厅源码,棋牌游戏源码,牛牛源码,红黑大战源码,龙虎斗源码,捕鱼源码,多人在线棋牌,Cocos2d-x,Lua,Erlang游戏服务端,游戏服务端源码,匹配系统,机器人玩家,运营后台">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://github.com/niubideren111/hero-ddz-multigame-platform/">
+<link rel="alternate" hreflang="zh-CN" href="https://github.com/niubideren111/hero-ddz-multigame-platform/">
+<link rel="alternate" hreflang="zh-TW" href="https://github.com/niubideren111/hero-ddz-multigame-platform/zh-TW.html">
+<link rel="alternate" hreflang="en" href="https://github.com/niubideren111/hero-ddz-multigame-platform/en.html">
+<link rel="alternate" hreflang="x-default" href="https://github.com/niubideren111/hero-ddz-multigame-platform/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="英雄斗地主源码｜斗地主·扎金花·棋牌大厅">
+<meta property="og:description" content="7款游戏共用大厅、账号和运营后台；Cocos2d-x Lua + Erlang/OTP + PHP + MySQL；含部署文档、演示 APK 和商业授权说明。">
+<meta property="og:url" content="https://github.com/niubideren111/hero-ddz-multigame-platform/">
+<meta property="og:image" content="https://github.com/niubideren111/hero-ddz-multigame-platform/assets/Screenshots/1111.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/Screenshots/1111.png">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://github.com/niubideren111/hero-ddz-multigame-platform/#website",
+      "name":"英雄斗地主源码平台",
+      "url":"https://github.com/niubideren111/hero-ddz-multigame-platform/",
+      "inLanguage":["zh-CN","zh-TW","en"]
+    },
+    {
+      "@type":"SoftwareApplication",
+      "name":"英雄斗地主多人在线棋牌大厅",
+      "applicationCategory":"GameApplication",
+      "operatingSystem":"Android",
+      "description":"斗地主、扎金花、拼十、百人牛牛、千炮捕鱼、龙虎斗、红黑大战共用大厅和运营后台；Cocos2d-x Lua 客户端、Erlang/OTP 多节点服务端、PHP/Kohana 后台、MySQL。",
+      "url":"https://github.com/niubideren111/hero-ddz-multigame-platform/",
+      "sameAs":["https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"这是完整的棋牌大厅源码吗？","acceptedAnswer":{"@type":"Answer","text":"公开仓库用于展示项目；完整客户端、服务端、运营后台、数据库和部署文档按商业授权方式交付。演示版使用模拟充值。"}},
+        {"@type":"Question","name":"包含哪些游戏？","acceptedAnswer":{"@type":"Answer","text":"斗地主、扎金花（拼三张）、拼十、百人牛牛、千炮捕鱼、龙虎斗、红黑大战，共用账号、大厅和运营后台。"}},
+        {"@type":"Question","name":"技术栈是什么？","acceptedAnswer":{"@type":"Answer","text":"Cocos2d-x 3.12 + Lua 客户端，Erlang/OTP 18.3 多节点服务端，PHP/Kohana 运营后台，MySQL 数据库。"}},
+        {"@type":"Question","name":"能在线上运营吗？","acceptedAnswer":{"@type":"Answer","text":"项目提供可运行的开发/演示版本和技术文档。上线需要自行完成资质、隐私、权限、SDK、签名和内容审核等合规工作，不承诺平台审核结果。"}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">英雄斗地主 · Hero DDZ</div>
+    <nav>
+      <a class="navlink" href="#games">游戏</a>
+      <a class="navlink" href="#tech">技术</a>
+      <a class="navlink" href="#features">功能</a>
+      <a class="navlink" href="#faq">FAQ</a>
+      <a class="navlink" href="https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby">GitHub</a>
+    </nav>
+    <div class="lang"><a class="on" href="./">简体</a><a href="zh-TW.html">繁體</a><a href="en.html">EN</a></div>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <h1>英雄斗地主<br><span>斗地主 · 扎金花 · 棋牌大厅源码</span></h1>
+  <p class="lead">一套可运行的多人在线棋牌大厅：Cocos2d-x Lua 客户端、Erlang/OTP 多节点服务端、PHP 运营后台、MySQL 数据库。七款游戏共用账号、大厅、充值和后台，不是只有几张截图。</p>
+  <div class="cta">
+    <a class="btn primary" href="https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby">查看 GitHub 项目</a>
+    <a class="btn" href="#features">看功能清单</a>
+    <a class="btn" href="#license">源码与授权</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>7</b><span>款游戏共用大厅</span></div>
+    <div class="stat"><b>4</b><span>个 Erlang 服务节点</span></div>
+    <div class="stat"><b>1</b><span>套账号与运营后台</span></div>
+    <div class="stat"><b>3</b><span>语言展示页</span></div>
+  </div>
+</div>
+
+<section id="games"><div class="wrap">
+  <h2>七款游戏，一套大厅</h2>
+  <p class="note">斗地主、扎金花（拼三张）、拼十、百人牛牛、千炮捕鱼、龙虎斗、红黑大战。玩法共用登录、房间、匹配、机器人、结算、模拟充值、活动、公告和排行榜。</p>
+  <div class="games">
+    <div class="game">斗地主</div><div class="game">扎金花（拼三张）</div><div class="game">拼十</div><div class="game">百人牛牛</div>
+    <div class="game">千炮捕鱼</div><div class="game">龙虎斗</div><div class="game">红黑大战</div><div class="game">活动与转盘</div>
+  </div>
+</div></section>
+
+<section id="tech"><div class="wrap">
+  <h2>技术底座</h2>
+  <div class="grid">
+    <div class="card"><h3>Cocos2d-x 3.12 + Lua</h3><p>Android 客户端，场景、房间、牌局和资源热更新结构完整；Ant 构建 APK。</p></div>
+    <div class="card"><h3>Erlang/OTP 18.3</h3><p>center_server、game_gateway、game_server、game_ai 四节点；玩家进程、房间和机器人分工。</p></div>
+    <div class="card"><h3>PHP + Kohana + MySQL</h3><p>独立运营后台：服务器/数据库配置、实时在线、玩家、充值、活动、公告和菜单权限。</p></div>
+  </div>
+  <div class="arch">Android / Cocos2d-x Lua
+        |
+        | 自定义 TCP 二进制协议
+        v
+   game_gateway
+        |
+        v
+ center_server  &lt;---&gt;  game_server  &lt;---&gt;  game_ai
+        |                |
+        +-------+--------+
+                |
+              MySQL
+                |
+        PHP / Kohana 后台
+                |
+              Apache</div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <h2>功能覆盖</h2>
+  <div class="grid">
+    <div class="card"><h3>玩家侧</h3><p>账号/游客登录、选房、匹配、机器人补位、完整牌局、结算、续局、离开、模拟充值、个人资料和玩家信息。</p></div>
+    <div class="card"><h3>大厅与活动</h3><p>七日福利、活动、公告、排行榜、大转盘、砸金猪、邮件、兑换和免费金币入口。</p></div>
+    <div class="card"><h3>运营后台</h3><p>服务器/大区/数据库配置、实时数据、玩家查询、充值、活动、公告、菜单和权限组。</p></div>
+    <div class="card"><h3>工程能力</h3><p>协议字段兼容、空值保护、玩家进程隔离、断线重连、房间状态同步和部署文档。</p></div>
+    <div class="card"><h3>可交付性</h3><p>客户端、服务端、运营后台、数据库脚本、部署说明、演示 APK 和测试账号。</p></div>
+    <div class="card"><h3>可扩展性</h3><p>多游戏大厅结构，适合二次开发、品牌替换、定制玩法和运营活动扩展。</p></div>
+  </div>
+</div></section>
+
+<section id="screens"><div class="wrap">
+  <h2>界面预览</h2>
+  <div class="shots">
+    <img src="assets/Screenshots/1111.png" alt="英雄斗地主大厅界面" loading="lazy">
+    <img src="assets/Screenshots/2323.png" alt="斗地主牌局界面" loading="lazy">
+    <img src="assets/Screenshots/3333.png" alt="棋牌小游戏大厅界面" loading="lazy">
+    <img src="assets/Screenshots/444444.png" alt="游戏结算与活动界面" loading="lazy">
+  </div>
+</div></section>
+
+<section id="license"><div class="wrap">
+  <h2>演示、源码与商业授权</h2>
+  <p>公开仓库是项目展示页；完整客户端、服务端、后台、数据库和部署文档按商业授权方式交付，支持品牌替换、界面调整、玩法定制和部署协助。</p>
+  <p class="note">演示使用模拟充值，不涉及真实货币；不提供赌博、私服、外挂、破解或平台审核规避。实际商用需自行取得相应资质并遵守当地法律和平台规则。</p>
+  <div class="cta">
+    <a class="btn primary" href="https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby/releases">查看 Releases / 演示 APK</a>
+    <a class="btn" href="https://t.me/alibabama401">Telegram</a>
+    <a class="btn" href="mailto:ttpoker40@gmail.com">Email</a>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>常见问题</h2>
+  <details open><summary>这是完整源码还是只有展示？</summary><p>公开仓库用于展示项目；完整客户端、服务端、运营后台、数据库和部署文档按商业授权交付。演示 APK 可以先看实际运行效果。</p></details>
+  <details><summary>包含哪些游戏？</summary><p>斗地主、扎金花（拼三张）、拼十、百人牛牛、千炮捕鱼、龙虎斗、红黑大战，共用大厅、账号和运营后台。</p></details>
+  <details><summary>技术栈是什么？</summary><p>Cocos2d-x 3.12 + Lua 客户端，Erlang/OTP 18.3 多节点服务端，PHP/Kohana 运营后台，MySQL 数据库。</p></details>
+  <details><summary>能保证上架或盈利吗？</summary><p>不承诺平台审核、收入或运营结果。项目提供可运行的开发/演示版本和技术文档，实际运营取决于产品、合规、推广和运营能力。</p></details>
+  <details><summary>怎么联系商业合作？</summary><p>通过 GitHub Issues、Telegram @alibabama401 或邮箱 ttpoker40@gmail.com 联系，说明用途、部署环境和定制需求。</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="links"><a href="https://github.com/niubideren111/hero-ddz-multigame-platform">GitHub</a><a href="https://github.com/niubideren111/hero-ddz-multigame-platform/releases">Releases</a><a href="zh-TW.html">繁體中文</a><a href="en.html">English</a></div>
+  <p>英雄斗地主 · 斗地主/扎金花/棋牌大厅源码平台 · 演示环境使用模拟充值，不涉及真实货币。</p>
+</div></footer>
+</body>
+</html>

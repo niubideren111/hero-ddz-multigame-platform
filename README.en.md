@@ -1,81 +1,93 @@
-# hero-ddz-multigame-platform，全棧多人在線棋牌大廳平台，鬥地主源碼，扎金花源碼，牛牛源碼，紅黑大戰，龍虎鬥，捕魚源碼，百人牛牛，龍虎鬥
+# Hero DDZ hero-ddz-multigame-platform — Dou Dizhu, Zha Jin Hua & Card Game Lobby Source
+
+**Multiplayer card-game lobby: Cocos2d-x Lua client + Erlang/OTP multi-node server + PHP operations admin + MySQL.**
+
+[简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
+
+**Live site:** [简体中文](https://github.com/niubideren111/hero-ddz-multigame-platform/) · [繁體中文](https://github.com/niubideren111/hero-ddz-multigame-platform/zh-TW.html) · [English](https://github.com/niubideren111/hero-ddz-multigame-platform/en.html)
+
+---
+
+## Looking for one of these?
+
+- Dou Dizhu source with full rounds, settlement and continue-game
+- Zha Jin Hua (Pai San Zhang) source with rooms, matchmaking and robots
+- Card-game lobby source with shared accounts and admin
+- Bull, Red-Black, Dragon-Tiger and Fishing in one lobby
+- Operations admin with real-time data, players, recharge and activities
+- Deployment docs and demo APK — not just screenshots
+
+## Seven games
+
+Dou Dizhu · Zha Jin Hua (Pai San Zhang) · Pai Shi · Hundred-Person Bull · Fishing · Dragon-Tiger · Red-Black Battle
+
+## What is in the lobby
+
+Account login → choose a game → room/matchmaking → robot fill → play → settlement → continue/leave → simulated recharge → activities, notices, rankings, reward wheel and gold-pig rewards.
+
+Operations admin: server configuration, real-time online data, player lookup, recharge records, activities, notices, menus and permissions.
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| Client | Cocos2d-x 3.12 + Lua, Android |
+| Server | Erlang/OTP 18.3, four nodes: center / gateway / game / AI |
+| Protocol | Custom TCP binary protocol with versioning |
+| Database | MySQL 5.7 |
+| Admin | PHP + Kohana + Apache |
+
+## Why this is not a demo-only project
+
+- Player-process isolation: a recharge or room failure does not take down the whole player process
+- Protocol compatibility: guarded branches for old clients receiving new fields
+- Reconnect support: room-state snapshots allow recovery after a reconnect
+- A working admin: real-time statistics, player management and activity configuration
+
+## Screenshots
+
+<table>
+  <tr>
+    <td><img src="docs/assets/Screenshots/1111.png" alt="Hero DDZ lobby"><br/></td>
+    <td><img src="docs/assets/Screenshots/2323.png" alt="Dou Dizhu table"><br/></td>
+  </tr>
+  <tr>
+    <td><img src="docs/assets/Screenshots/3333.png" alt="Card game lobby"><br/></td>
+    <td><img src="docs/assets/Screenshots/66666.png" alt="Game screen"><br/></td>
+  </tr>
+  <tr>
+    <td><img src="docs/assets/Screenshots/77777.png" alt="Activity screen"><br/></td>
+    <td><img src="docs/assets/Screenshots/55555.png" alt="Game lobby"><br/></td>
+  </tr>
+  <tr>
+    <td><img src="docs/assets/Screenshots/444444.png" alt="Settlement and activity screen"><br/></td>
+    <td><img src="docs/assets/Screenshots/88888.png" alt="Game screen"><br/></td>
+  </tr>
+  <tr>
+    <td><img src="docs/assets/Screenshots/9999.png" alt="Game table"><br/></td>
+    <td><img src="docs/assets/Screenshots/9001.png" alt="Game screen"><br/></td>
+  </tr>
+</table>
+
+## Demo, source and commercial cooperation
+
+- Releases / demo APK: <https://github.com/niubideren111/hero-ddz-multigame-platform/releases>
+- The public repository is a showcase. The full client, server, operations admin, database and deployment documentation are available under a commercial source license.
+- Options include white-label, UI changes, custom gameplay, admin extensions and deployment support.
+- Telegram: [@@fox_lovemyself(https://t.me/fox_lovemyself)
 
 
-# 英雄鬥地主多遊戲平台
+## Compliance
 
-**一套完整、可運行的多人在線休閒遊戲平台：Cocos2d-x Lua 客戶端 + Erlang/OTP 服務端 + PHP 運營後台 + MySQL。**
+No real-money gambling, private servers, cheats, cracks or platform-review bypass is provided. Production use must obtain the required qualifications and comply with local laws and platform rules. The demo uses simulated recharge only. Minors must not use it.
 
-> 英雄鬥地主：一套完整可運行的多人在線休閒遊戲平台，包含客戶端、服務端、運營後台、資料庫與部署文件。
+## Search keywords
 
-![license](https://img.shields.io/badge/license-Commercial%20Source%20License-blue)
-![client](https://img.shields.io/badge/client-Cocos2d--x%203.12%20%2F%20Lua-orange)
-![server](https://img.shields.io/badge/server-Erlang%2FOTP%2018.3-red)
-![admin](https://img.shields.io/badge/admin-PHP%20%2F%20Kohana-purple)
-![database](https://img.shields.io/badge/database-MySQL%205.7-informational)
+Dou Dizhu source · Zha Jin Hua source · Pai San Zhang source · card game lobby source · bull game source · Red-Black source · Dragon-Tiger source · fishing game source · multiplayer card game · Cocos2d-x · Erlang game server · matchmaking · robot players · operations admin
 
-## 這是什麼？
+---
 
-英雄鬥地主是一套面向多遊戲休閒棋牌與街機大廳的全棧平台：
+## Other languages
 
-- **鬥地主（Dou Dizhu）**
-- **拼三張（Pai San Zhang）**
-- **拼十（Pai Shi）**
-- **百人牛牛（Hundred-Person Bull）**
-- **千炮捕魚（Thousand-Cannon Fishing）**
-- **龍虎鬥（Dragon-Tiger）**
-- **紅黑大戰（Red-Black Battle）**
-
-它不是 UI 演示。專案包含認證、大廳、房間、匹配、機器人對手、結算、續局流程、模擬儲值、活動、公告、排行榜、轉盤獎勵、金豬獎勵，以及獨立的運營管理後台。
-
-## 專案亮點
-
-- **全棧**：Android 客戶端、Erlang 遊戲服務端、PHP 管理後台、MySQL 資料庫結構、部署文件。
-- **多遊戲大廳**：七款可玩遊戲共用一套帳號、大廳、儲值、活動和運營系統。
-- **真實多人架構**：中心服、閘道、遊戲服和 AI 節點；自訂 TCP 二進位協定；房間/玩家行程。
-- **運營後台**：伺服器/區服/資料庫設定、即時統計、玩家、儲值、活動、公告、選單與權限。
-- **便於演示**：測試帳號、模擬支付模式、一鍵 APK 建置說明，以及有文件說明的虛擬機部署。
-- **工程深度**：協定相容性修復、斷線重連處理、房間狀態同步、後台統計、資料庫結構遷移、部署排障。
-
-## 產品截圖
-
-![鬥地主大廳](docs/assets/Screenshots/1111.png)
-![鬥地主遊戲頁面](docs/assets/Screenshots/3333.png)
-![拼三張](docs/assets/Screenshots/2323.png)
-
-![千炮捕魚](docs/assets/Screenshots/444444.png)
-!(docs/assets/Screenshots/55555.png)
-
-
-![拼十](docs/assets/Screenshots/66666.png)
-![拼十遊戲中]((docs/assets/Screenshots/77777.png)
-
-![龍虎鬥](docs/assets/Screenshots/88888.png)
-![百人牛牛](docs/assets/Screenshots/901.png)
-![百人牛牛](docs/assets/Screenshots/9999.png)
-
-
-## 聯絡方式
-
-
-Telegram：@fox_lovemyself
-
-
-## 架構
-
-```text
-Android / Cocos2d-x Lua 客戶端
-            |
-            | TCP（自訂二進位協定）
-            v
-      game_gateway
-            |
-            v
-   center_server  <------>  game_server  <---->  game_ai
-            |                   |
-            +---------+---------+
-                      |
-                    MySQL
-                      |
-              PHP / Kohana 管理後台
-                      |
-                  Apache
+- [简体中文 README](README.md)
+- [繁體中文 README](README.zh-TW.md)

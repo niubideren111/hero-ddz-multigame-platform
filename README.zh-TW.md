@@ -1,81 +1,93 @@
-# hero-ddz-multigame-platform，全棧多人在線棋牌大廳平台，鬥地主源碼，扎金花源碼，牛牛源碼，紅黑大戰，龍虎鬥，捕魚源碼，百人牛牛，龍虎鬥
+# 英雄鬥地主 hero-ddz-multigame-platform｜鬥地主·紮金花·棋牌大廳源碼平台
+
+**多人在線棋牌大廳：Cocos2d-x Lua 用戶端 + Erlang/OTP 多節點伺服器 + PHP 運營後台 + MySQL。**
+
+[简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
+
+**在線展示 / Live site：** [简体中文](https://github.com/niubideren111/hero-ddz-multigame-platform/) · [繁體中文](https://github.com/niubideren111/hero-ddz-multigame-platform/zh-TW.html) · [English](https://github.com/niubideren111/hero-ddz-multigame-platform/en.html)
+
+---
+
+## 你想找的是不是這些
+
+- 鬥地主源碼，能跑完整對局、結算、續局
+- 紮金花（拼三張）源碼，帶房間、匹配、機器人
+- 棋牌大廳源碼，多遊戲共用帳號和後台
+- 牛牛、紅黑大戰、龍虎鬥、捕魚，一套大廳全帶
+- 運營後台，能看即時資料、玩家、儲值、活動
+- 部署文件 + 演示 APK，不是只有幾張截圖
+
+## 七款遊戲
+
+鬥地主 · 紮金花（拼三張）· 拼十 · 百人牛牛 · 千炮捕魚 · 龍虎鬥 · 紅黑大戰
+
+## 大廳裡有什麼
+
+帳號登入 → 大廳選遊戲 → 房間/匹配 → 機器人補位 → 對局 → 結算 → 續局/離開 → 模擬儲值 → 活動/公告/排行榜/轉盤/金豬。
+
+運營後台：伺服器設定、即時在線、玩家查詢、儲值紀錄、活動公告、選單權限。
+
+## 技術底座
+
+| 層 | 技術 |
+|---|---|
+| 用戶端 | Cocos2d-x 3.12 + Lua，Android |
+| 伺服器 | Erlang/OTP 18.3，center / gateway / game / AI 四節點 |
+| 協定 | 自訂 TCP 二進位協定，帶版本 |
+| 資料庫 | MySQL 5.7 |
+| 後台 | PHP + Kohana + Apache |
+
+## 為什麼不是 Demo
+
+- 玩家行程隔離：儲值和房間操作失敗不拖垮整個玩家行程
+- 協定相容：舊用戶端遇到新欄位有保護分支
+- 斷線重連：房間狀態快照，重連可恢復
+- 後台能用：即時統計、玩家管理、活動設定不是擺設
+
+## 介面預覽
+
+<table>
+  <tr>
+    <td><img src="docs/assets/Screenshots/1111.png" alt="英雄鬥地主大廳"><br/></td>
+    <td><img src="docs/assets/Screenshots/2323.png" alt="鬥地主牌局"><br/></td>
+  </tr>
+  <tr>
+    <td><img src="docs/assets/Screenshots/3333.png" alt="棋牌小遊戲大廳"><br/></td>
+    <td><img src="docs/assets/Screenshots/66666.png" alt="遊戲介面"><br/></td>
+  </tr>
+  <tr>
+    <td><img src="docs/assets/Screenshots/77777.png" alt="活動介面"><br/></td>
+    <td><img src="docs/assets/Screenshots/55555.png" alt="遊戲大廳"><br/></td>
+  </tr>
+  <tr>
+    <td><img src="docs/assets/Screenshots/444444.png" alt="結算與活動"><br/></td>
+    <td><img src="docs/assets/Screenshots/88888.png" alt="遊戲介面"><br/></td>
+  </tr>
+  <tr>
+    <td><img src="docs/assets/Screenshots/9999.png" alt="遊戲桌面"><br/></td>
+    <td><img src="docs/assets/Screenshots/9001.png" alt="遊戲畫面"><br/></td>
+  </tr>
+</table>
+
+## 演示、源碼與商業合作
+
+- Releases / 演示 APK：<https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby/releases>
+- 公開倉庫是專案展示頁；完整用戶端、伺服器、運營後台、資料庫和部署文件按商業授權方式交付。
+- 支援品牌替換、介面調整、玩法訂製、後台擴展和部署協助。
+- Telegram：[@fox_lovemyself)](https://t.me/fox_lovemyself))
 
 
-# 英雄鬥地主多遊戲平台
+## 合規
 
-**一套完整、可運行的多人在線休閒遊戲平台：Cocos2d-x Lua 客戶端 + Erlang/OTP 服務端 + PHP 運營後台 + MySQL。**
+不提供賭博、私服、外掛、破解或平台審核規避服務。商用需自行取得資質並遵守當地法律與平台規則。演示環境使用模擬儲值，不涉及真實貨幣。未成年人請勿使用。
 
-> 英雄鬥地主：一套完整可運行的多人在線休閒遊戲平台，包含客戶端、服務端、運營後台、資料庫與部署文件。
+## 搜尋關鍵詞
 
-![license](https://img.shields.io/badge/license-Commercial%20Source%20License-blue)
-![client](https://img.shields.io/badge/client-Cocos2d--x%203.12%20%2F%20Lua-orange)
-![server](https://img.shields.io/badge/server-Erlang%2FOTP%2018.3-red)
-![admin](https://img.shields.io/badge/admin-PHP%20%2F%20Kohana-purple)
-![database](https://img.shields.io/badge/database-MySQL%205.7-informational)
+鬥地主源碼 · 紮金花源碼 · 拼三張源碼 · 棋牌大廳源碼 · 牛牛源碼 · 紅黑大戰源碼 · 龍虎鬥源碼 · 捕魚源碼 · 多人在線棋牌 · Cocos2d-x · Erlang 遊戲伺服器 · 匹配系統 · 機器人玩家 · 運營後台
 
-## 這是什麼？
+---
 
-英雄鬥地主是一套面向多遊戲休閒棋牌與街機大廳的全棧平台：
+## 其他語言 / Other languages
 
-- **鬥地主（Dou Dizhu）**
-- **拼三張（Pai San Zhang）**
-- **拼十（Pai Shi）**
-- **百人牛牛（Hundred-Person Bull）**
-- **千炮捕魚（Thousand-Cannon Fishing）**
-- **龍虎鬥（Dragon-Tiger）**
-- **紅黑大戰（Red-Black Battle）**
-
-它不是 UI 演示。專案包含認證、大廳、房間、匹配、機器人對手、結算、續局流程、模擬儲值、活動、公告、排行榜、轉盤獎勵、金豬獎勵，以及獨立的運營管理後台。
-
-## 專案亮點
-
-- **全棧**：Android 客戶端、Erlang 遊戲服務端、PHP 管理後台、MySQL 資料庫結構、部署文件。
-- **多遊戲大廳**：七款可玩遊戲共用一套帳號、大廳、儲值、活動和運營系統。
-- **真實多人架構**：中心服、閘道、遊戲服和 AI 節點；自訂 TCP 二進位協定；房間/玩家行程。
-- **運營後台**：伺服器/區服/資料庫設定、即時統計、玩家、儲值、活動、公告、選單與權限。
-- **便於演示**：測試帳號、模擬支付模式、一鍵 APK 建置說明，以及有文件說明的虛擬機部署。
-- **工程深度**：協定相容性修復、斷線重連處理、房間狀態同步、後台統計、資料庫結構遷移、部署排障。
-
-## 產品截圖
-
-![鬥地主大廳](docs/assets/Screenshots/1111.png)
-![鬥地主遊戲頁面](docs/assets/Screenshots/3333.png)
-![拼三張](docs/assets/Screenshots/2323.png)
-
-![千炮捕魚](docs/assets/Screenshots/444444.png)
-!(docs/assets/Screenshots/55555.png)
-
-
-![拼十](docs/assets/Screenshots/66666.png)
-![拼十遊戲中]((docs/assets/Screenshots/77777.png)
-
-![龍虎鬥](docs/assets/Screenshots/88888.png)
-![百人牛牛](docs/assets/Screenshots/901.png)
-![百人牛牛](docs/assets/Screenshots/9999.png)
-
-
-## 聯絡方式
-
-
-Telegram：@fox_lovemyself
-
-
-## 架構
-
-```text
-Android / Cocos2d-x Lua 客戶端
-            |
-            | TCP（自訂二進位協定）
-            v
-      game_gateway
-            |
-            v
-   center_server  <------>  game_server  <---->  game_ai
-            |                   |
-            +---------+---------+
-                      |
-                    MySQL
-                      |
-              PHP / Kohana 管理後台
-                      |
-                  Apache
+- [简体中文 README](README.md)
+- [English README](README.en.md)

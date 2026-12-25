@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero DDZ — Dou Dizhu, Zha Jin Hua &amp; Card Game Lobby Source | Cocos2d-x Lua + Erlang</title>
+<meta name="description" content="Multiplayer card game lobby source: Dou Dizhu, Zha Jin Hua (Pai San Zhang), Pai Shi, Hundred-Person Bull, Fishing, Dragon-Tiger, Red-Black Battle. Cocos2d-x Lua client, Erlang/OTP multi-node server, PHP admin, MySQL. Lobby, rooms, matchmaking, robots, simulated recharge, activities and deployment docs.">
+<meta name="keywords" content="Dou Dizhu source,Zha Jin Hua source,Pai San Zhang source,card game lobby source,multiplayer card game source,Erlang game server,Cocos2d-x Lua,game backend,game server source,matchmaking,robot players,operations admin">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alibabamayun888.github.io/ddz-zhajinhua-card-lobby/en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://alibabamayun888.github.io/ddz-zhajinhua-card-lobby/">
+<link rel="alternate" hreflang="zh-TW" href="https://alibabamayun888.github.io/ddz-zhajinhua-card-lobby/zh-TW.html">
+<link rel="alternate" hreflang="en" href="https://alibabamayun888.github.io/ddz-zhajinhua-card-lobby/en.html">
+<link rel="alternate" hreflang="x-default" href="https://alibabamayun888.github.io/ddz-zhajinhua-card-lobby/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:title" content="Hero DDZ — Dou Dizhu, Zha Jin Hua &amp; Card Game Lobby Source">
+<meta property="og:description" content="Seven games, one lobby, one account system, one operations admin. Cocos2d-x Lua + Erlang/OTP + PHP + MySQL; deployment docs, demo APK and commercial licensing.">
+<meta property="og:url" content="https://alibabamayun888.github.io/ddz-zhajinhua-card-lobby/en.html">
+<meta property="og:image" content="https://alibabamayun888.github.io/ddz-zhajinhua-card-lobby/assets/Screenshots/1111.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/Screenshots/1111.png">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Hero DDZ Multiplayer Card Game Lobby","applicationCategory":"GameApplication","operatingSystem":"Android","inLanguage":"en","description":"Dou Dizhu, Zha Jin Hua, Pai Shi, Hundred-Person Bull, Fishing, Dragon-Tiger and Red-Black Battle share one lobby and operations backend. Cocos2d-x Lua client, Erlang/OTP multi-node server, PHP/Kohana admin and MySQL.","url":"https://alibabamayun888.github.io/ddz-zhajinhua-card-lobby/en.html","sameAs":["https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby"]}
+</script>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand">Hero DDZ</div>
+  <nav><a class="navlink" href="#games">Games</a><a class="navlink" href="#tech">Tech</a><a class="navlink" href="#features">Features</a><a class="navlink" href="#faq">FAQ</a><a class="navlink" href="https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby">GitHub</a></nav>
+  <div class="lang"><a href="./">简体</a><a href="zh-TW.html">繁體</a><a class="on" href="en.html">EN</a></div>
+</div></header>
+<main>
+<div class="wrap hero">
+  <h1>Hero DDZ<br><span>Dou Dizhu · Zha Jin Hua · Card Game Lobby Source</span></h1>
+  <p class="lead">A runnable multiplayer card-game lobby: Cocos2d-x Lua client, Erlang/OTP multi-node server, PHP operations backend and MySQL. Seven games share one account system, lobby, recharge flow and admin — not a screenshot-only demo.</p>
+  <div class="cta"><a class="btn primary" href="https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby">View GitHub repository</a><a class="btn" href="#features">Feature list</a><a class="btn" href="#license">Source &amp; licensing</a></div>
+  <div class="stats"><div class="stat"><b>7</b><span>games in one lobby</span></div><div class="stat"><b>4</b><span>Erlang service nodes</span></div><div class="stat"><b>1</b><span>account &amp; admin system</span></div><div class="stat"><b>3</b><span>language pages</span></div></div>
+</div>
+<section id="games"><div class="wrap">
+  <h2>Seven games, one lobby</h2>
+  <p class="note">Dou Dizhu, Zha Jin Hua (Pai San Zhang), Pai Shi, Hundred-Person Bull, Fishing, Dragon-Tiger and Red-Black Battle. They share login, rooms, matchmaking, robot players, settlement, simulated recharge, activities, notices and rankings.</p>
+  <div class="games"><div class="game">Dou Dizhu</div><div class="game">Zha Jin Hua</div><div class="game">Pai Shi</div><div class="game">Hundred-Person Bull</div><div class="game">Fishing</div><div class="game">Dragon-Tiger</div><div class="game">Red-Black Battle</div><div class="game">Activities &amp; wheel</div></div>
+</div></section>
+<section id="tech"><div class="wrap">
+  <h2>Technology stack</h2>
+  <div class="grid">
+    <div class="card"><h3>Cocos2d-x 3.12 + Lua</h3><p>Android client with scenes, rooms, card/arcade gameplay, assets and an Ant APK build.</p></div>
+    <div class="card"><h3>Erlang/OTP 18.3</h3><p>Center server, gateway, game server and AI node; player processes, rooms and robot players are isolated.</p></div>
+    <div class="card"><h3>PHP + Kohana + MySQL</h3><p>Operations admin for server/database config, real-time online data, players, recharge, activities, notices and menu permissions.</p></div>
+  </div>
+  <div class="arch">Android / Cocos2d-x Lua
+        |
+        | custom TCP binary protocol
+        v
+   game_gateway
+        |
+        v
+ center_server  &lt;---&gt;  game_server  &lt;---&gt;  game_ai
+        |                |
+        +-------+--------+
+                |
+              MySQL
+                |
+        PHP / Kohana admin
+                |
+              Apache</div>
+</div></section>
+<section id="features"><div class="wrap">
+  <h2>What is included</h2>
+  <div class="grid">
+    <div class="card"><h3>Player side</h3><p>Account/guest login, room selection, matchmaking, robot fill, full game flow, settlement, continue/leave, simulated recharge, profile and player info.</p></div>
+    <div class="card"><h3>Lobby &amp; activities</h3><p>Seven-day rewards, activities, notices, rankings, reward wheel, gold-pig rewards, mail, exchange and free-coin entry.</p></div>
+    <div class="card"><h3>Operations admin</h3><p>Server/region/database config, real-time data, player lookup, recharge, activities, notices, menus and permission groups.</p></div>
+    <div class="card"><h3>Engineering</h3><p>Protocol compatibility, null guards, player-process isolation, reconnect handling, room-state sync and deployment docs.</p></div>
+    <div class="card"><h3>Deliverables</h3><p>Client, server, admin, database scripts, deployment notes, demo APK and test accounts.</p></div>
+    <div class="card"><h3>Extensibility</h3><p>Multi-game lobby structure suitable for white-label, UI changes, new gameplay and operations features.</p></div>
+  </div>
+</div></section>
+<section id="screens"><div class="wrap">
+  <h2>Screenshots</h2>
+  <div class="shots"><img src="assets/Screenshots/1111.png" alt="Hero DDZ lobby" loading="lazy"><img src="assets/Screenshots/2323.png" alt="Dou Dizhu table" loading="lazy"><img src="assets/Screenshots/3333.png" alt="Card game lobby" loading="lazy"><img src="assets/Screenshots/444444.png" alt="Game result and activity UI" loading="lazy"></div>
+</div></section>
+<section id="license"><div class="wrap">
+  <h2>Demo, source and commercial licensing</h2>
+  <p>The public repository is a showcase. The full client, server, admin, database and deployment documentation are available under a commercial source license, with white-label, UI, gameplay and deployment support options.</p>
+  <p class="note">The demo uses simulated recharge only. No real-money gambling, piracy, cheats, private servers or platform-review bypass. Production use must comply with local laws, age restrictions and platform rules.</p>
+  <div class="cta"><a class="btn primary" href="https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby/releases">Releases / demo APK</a><a class="btn" href="https://t.me/alibabama401">Telegram</a><a class="btn" href="mailto:ttpoker40@gmail.com">Email</a></div>
+</div></section>
+<section id="faq"><div class="wrap">
+  <h2>FAQ</h2>
+  <details open><summary>Is this the complete source or a showcase?</summary><p>The public repository is a showcase. The full client, server, operations admin, database and deployment documentation are delivered under a commercial license. The demo APK shows the running product.</p></details>
+  <details><summary>Which games are included?</summary><p>Dou Dizhu, Zha Jin Hua (Pai San Zhang), Pai Shi, Hundred-Person Bull, Fishing, Dragon-Tiger and Red-Black Battle, sharing the lobby, accounts and operations admin.</p></details>
+  <details><summary>What is the tech stack?</summary><p>Cocos2d-x 3.12 + Lua client, Erlang/OTP 18.3 multi-node server, PHP/Kohana admin and MySQL.</p></details>
+  <details><summary>Do you guarantee app-store approval or revenue?</summary><p>No. The project provides a runnable development/demo version and technical documentation. Approval and revenue depend on the product, compliance, marketing and operations.</p></details>
+  <details><summary>How can I contact you?</summary><p>Use GitHub Issues, Telegram @alibabama401 or email ttpoker40@gmail.com. Include your use case, deployment target and customization needs.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="links"><a href="https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby">GitHub</a><a href="https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby/releases">Releases</a><a href="./">简体中文</a><a href="zh-TW.html">繁體中文</a></div><p>Hero DDZ · Dou Dizhu / Zha Jin Hua / card-game lobby source platform · Demo uses simulated recharge only.</p></div></footer>
+</body></html>
