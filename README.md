@@ -1,4 +1,4 @@
-# hero-ddz-multigame-platform,全栈多人在线棋牌大厅平台，斗地主源码，扎金花源码，牛牛源码，红黑大战，龙虎斗，捕鱼源码，百人牛牛，龙虎斗：Cocos2d-x Lua客户端、Erlang/OTP多节点服务器、PHP管理后台、MySQL
+# hero-ddz-multigame-platform,全栈多人在线棋牌大厅平台，斗地主源码，扎金花源码，牛牛源码，红黑大战，龙虎斗，捕鱼源码，百人牛牛，龙虎斗
 
 
 # 英雄斗地主多游戏平台
@@ -132,6 +132,13 @@ README.md
 - APK：见 [Releases](../../releases)
 - 演示账号：`<demo-user> / <demo-password>`（在私有交付包中提供，不在本公开仓库中）
 - 后台演示：`<demo-admin-url>`（请勿发布真实生产凭据）
+
+
+## 联系方式
+
+
+Telegram：@fox_lovemyself
+
 
 ### 2. 构建 Android 客户端
 
