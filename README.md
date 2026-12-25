@@ -52,6 +52,14 @@
 ![龙虎斗](docs/assets/Screenshots/88888.png)
 ![百人牛牛](docs/assets/Screenshots/901.png)
 ![百人牛牛](docs/assets/Screenshots/9999.png)
+
+
+## 联系方式
+
+
+Telegram：@fox_lovemyself
+
+
 ## 架构
 
 ```text
@@ -131,15 +139,6 @@ README.md
 
 
 
-### . 演示
-
-
-
-
-## 联系方式
-
-
-Telegram：@fox_lovemyself
 
 
 ### 2. 构建 Android 客户端
