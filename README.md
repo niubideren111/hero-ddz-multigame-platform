@@ -36,18 +36,22 @@
 - **便于演示**：测试账号、模拟支付模式、一键 APK 构建说明，以及有文档的虚拟机部署。
 - **工程深度**：协议兼容性修复、断线重连处理、房间状态同步、后台统计、数据库结构迁移、部署排障。
 
-## 截图
+## 产品截图
 
-> 请用存放在 `docs/images/` 中的截图替换这些占位符。
+![斗地主大厅](docs/assets/Screenshots/1111.png)
+![斗地主游戏页面](docs/assets/Screenshots/3333.png)
+![拼三张](docs/assets/Screenshots/2323.png)
 
-| 大厅 | 斗地主 | 小游戏 |
-|---|---|---|
-| ![lobby](docs/images/lobby.png) | ![doudizhu](docs/images/doudizhu.png) | ![minigames](docs/images/minigames.png) |
+![千炮捕鱼](docs/assets/Screenshots/444444.png)
+!(docs/assets/Screenshots/55555.png)
 
-| 后台仪表盘 | 充值 | 运营 |
-|---|---|---|
-| ![admin](docs/images/admin-dashboard.png) | ![recharge](docs/images/recharge.png) | ![operations](docs/images/operations.png) |
 
+!(docs/assets/Screenshots/66666.png)
+!(docs/assets/Screenshots/77777.png)
+
+!(docs/assets/Screenshots/88888.png)
+!(docs/assets/Screenshots/901.png)
+!(docs/assets/Screenshots/9999.png)
 ## 架构
 
 ```text
