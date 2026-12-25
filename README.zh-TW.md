@@ -69,11 +69,9 @@
   </tr>
 </table>
 
-## 演示、源碼與商業合作
+## 商業合作
 
-- Releases / 演示 APK：<https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby/releases>
-- 公開倉庫是專案展示頁；完整用戶端、伺服器、運營後台、資料庫和部署文件按商業授權方式交付。
-- 支援品牌替換、介面調整、玩法訂製、後台擴展和部署協助。
+
 - Telegram：[@fox_lovemyself)](https://t.me/fox_lovemyself))
 
 
