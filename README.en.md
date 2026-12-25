@@ -71,9 +71,6 @@ Operations admin: server configuration, real-time online data, player lookup, re
 
 ## Demo, source and commercial cooperation
 
-- Releases / demo APK: <https://github.com/niubideren111/hero-ddz-multigame-platform/releases>
-- The public repository is a showcase. The full client, server, operations admin, database and deployment documentation are available under a commercial source license.
-- Options include white-label, UI changes, custom gameplay, admin extensions and deployment support.
 - Telegram: [@@fox_lovemyself(https://t.me/fox_lovemyself)
 
 
